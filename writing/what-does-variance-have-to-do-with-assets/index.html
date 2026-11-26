@@ -64,6 +64,27 @@ footer.site a{color:var(--cream)}
 .art-body ol.footnotes{font-family:var(--sans);font-size:.88rem;color:var(--ink-muted);margin-top:1rem}
 .art-body hr{border:0;border-top:1px solid var(--cream-dark);margin:2.2rem 0}
 .art-body pre{background:var(--cream-dark);padding:1rem;overflow-x:auto;font-size:.9rem}
+.art-body h3,.art-body h4{scroll-margin-top:2rem}
+.toc-side{position:fixed;top:7rem;left:max(1.5rem,calc(50% - 350px - 290px));width:230px;max-height:calc(100vh - 10rem);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:var(--sans);z-index:5}
+.toc-side.show{opacity:1;visibility:visible}
+.toc-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.9rem}
+.toc-side ol,.toc-inline ol{list-style:none;margin:0;padding:0}
+.toc-side li{margin:0}
+.toc-side li a{display:block;padding:.38rem 0 .38rem .9rem;border-left:2px solid var(--cream-dark);color:var(--ink-faint);text-decoration:none;font-size:.86rem;line-height:1.35;transition:color .2s,border-color .2s}
+.toc-side li.sub a{padding-left:1.7rem;font-size:.8rem}
+.toc-side li a:hover{color:var(--ink)}
+.toc-side li a.on{color:var(--accent-dark);border-left-color:var(--accent)}
+.toc-inline{max-width:700px;margin:2.5rem auto 0;padding:0 1.5rem;font-family:var(--sans)}
+.toc-inline summary{cursor:pointer;font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);padding:.9rem 1.1rem;border:1px solid var(--cream-dark);list-style:none}
+.toc-inline summary::-webkit-details-marker{display:none}
+.toc-inline summary::after{content:"+";float:right;color:var(--accent)}
+.toc-inline[open] summary::after{content:"−"}
+.toc-inline ol{border:1px solid var(--cream-dark);border-top:0;padding:.6rem 1.1rem 1rem}
+.toc-inline li a{display:block;padding:.35rem 0;color:var(--ink-muted);text-decoration:none;font-size:.95rem}
+.toc-inline li.sub a{padding-left:1rem;font-size:.9rem}
+.toc-inline+.art-body{padding-top:2rem}
+@media(min-width:1240px){.toc-inline{display:none}.toc-inline+.art-body{padding-top:3.5rem}}
+@media(max-width:1239px){.toc-side{display:none}}
 .art-foot{max-width:700px;margin:0 auto;padding:1.5rem 1.5rem 4rem;border-top:1px solid var(--cream-dark)}
 .art-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
 .art-tags span{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-dark);background:rgba(79,94,34,.1);padding:.3rem .7rem}
@@ -88,8 +109,8 @@ footer.site a{color:var(--cream)}
   <h1 class="art-title">What does variance have to do with Assets</h1>
   <p class="art-sub">there&#x27;s something poetic at the end</p>
 </div></header>
-<div class="art-body">
-<p>One of the ways assets are classified is based on their <a href="/writing/risk-and-circuit-breakers/">risk</a>. Risk in finance is synonymous with variance. </p><p>Variance is a measure of how dispersed a sample is from its mean. The more the divergence, the higher the variance. This translates to the higher the variance, the higher the risk. </p><p>Risk is defined as the level of uncertainty. When there is a high uncertainty about the return an asset will provide, it is said to be a high-risk asset. When the uncertainty is low, then it is a low-risk asset.</p><p>Since the variance measures risk, it implies that assets that have returns that are widely dispersed are riskier. Investments with less dispersion in their returns are less risky.</p><p>The RELATIONSHIP BETWEEN risk and returns is directly proportional. </p><blockquote><p><em><strong>The higher the risk, the greater the expected return.</strong></em></p></blockquote><p>Assets are classified into three groups:</p><h3>Low-Risk Assets</h3><p>These are assets with considerable low risk. The returns from these assets are  also low. However, they provide a more stable source of returns than other asset types. They are mostly fixed assets. Low-risk assets include; bonds, Treasury bills, certificates of deposit and other high-yield savings accounts (HYSA).</p><h3>Medium-Risk Assets</h3><p>These are assets that have a bit more risk. They also have higher returns than low-risk assets. There are <em>“not too much, not too small”</em> risks and return assets. An example of such is rental properties. This could include real estate, equipment or machinery for rent, etc. These assets usually provide returns that are somewhat fixed with minimized risks. </p><h3>High-Risk Asset</h3><p>These are assets with the highest range of variances. They provide high returns as a compensation for the risks. These assets include stocks, cryptocurrencies, forex, commodities etc.</p><p><a href="https://www.youtube.com/watch?v=YtMubJvsoyc" rel="noopener" target="_blank">Watch on YouTube →</a></p><h3>How do you invest based on these asset types?</h3><p>For the uninitiated, it is important to diversify-to spread your investments across different asset types, from fixed income to medium and high risk assets. This prevents you from total ruin because you had only all your investments in one basket.</p><p><a href="/writing/avoid-total-ruin/">Avoid Total Ruin</a> — Muhammad’s Newsletter</p><p>The following factors will affect how much you put in a specific type of asset:</p><ul><li><p>Your time horizon</p></li><li><p><a href="/writing/risk-tolerance/">your risk profile</a>, which is affected by your age, your risk tolerance etc.</p></li></ul><p>Let me leave you with a few words I saw on Instagram.</p><p>“What works for them may not work for you.</p><p>What worked there may not work here. </p><p>And what worked then may not work now.”</p><p> And that is why it is called PERSONAL finance.</p>
+<aside class="toc-side" aria-label="Contents"><p class="toc-label">Contents</p><ol><li class=""><a href="#low-risk-assets">Low-Risk Assets</a></li><li class=""><a href="#medium-risk-assets">Medium-Risk Assets</a></li><li class=""><a href="#high-risk-asset">High-Risk Asset</a></li><li class=""><a href="#how-do-you-invest-based-on-these-asset-types">How do you invest based on these asset types?</a></li></ol></aside><details class="toc-inline"><summary>Contents</summary><ol><li class=""><a href="#low-risk-assets">Low-Risk Assets</a></li><li class=""><a href="#medium-risk-assets">Medium-Risk Assets</a></li><li class=""><a href="#high-risk-asset">High-Risk Asset</a></li><li class=""><a href="#how-do-you-invest-based-on-these-asset-types">How do you invest based on these asset types?</a></li></ol></details><div class="art-body">
+<p>One of the ways assets are classified is based on their <a href="/writing/risk-and-circuit-breakers/">risk</a>. Risk in finance is synonymous with variance. </p><p>Variance is a measure of how dispersed a sample is from its mean. The more the divergence, the higher the variance. This translates to the higher the variance, the higher the risk. </p><p>Risk is defined as the level of uncertainty. When there is a high uncertainty about the return an asset will provide, it is said to be a high-risk asset. When the uncertainty is low, then it is a low-risk asset.</p><p>Since the variance measures risk, it implies that assets that have returns that are widely dispersed are riskier. Investments with less dispersion in their returns are less risky.</p><p>The RELATIONSHIP BETWEEN risk and returns is directly proportional. </p><blockquote><p><em><strong>The higher the risk, the greater the expected return.</strong></em></p></blockquote><p>Assets are classified into three groups:</p><h3 id="low-risk-assets">Low-Risk Assets</h3><p>These are assets with considerable low risk. The returns from these assets are  also low. However, they provide a more stable source of returns than other asset types. They are mostly fixed assets. Low-risk assets include; bonds, Treasury bills, certificates of deposit and other high-yield savings accounts (HYSA).</p><h3 id="medium-risk-assets">Medium-Risk Assets</h3><p>These are assets that have a bit more risk. They also have higher returns than low-risk assets. There are <em>“not too much, not too small”</em> risks and return assets. An example of such is rental properties. This could include real estate, equipment or machinery for rent, etc. These assets usually provide returns that are somewhat fixed with minimized risks. </p><h3 id="high-risk-asset">High-Risk Asset</h3><p>These are assets with the highest range of variances. They provide high returns as a compensation for the risks. These assets include stocks, cryptocurrencies, forex, commodities etc.</p><p><a href="https://www.youtube.com/watch?v=YtMubJvsoyc" rel="noopener" target="_blank">Watch on YouTube →</a></p><h3 id="how-do-you-invest-based-on-these-asset-types">How do you invest based on these asset types?</h3><p>For the uninitiated, it is important to diversify-to spread your investments across different asset types, from fixed income to medium and high risk assets. This prevents you from total ruin because you had only all your investments in one basket.</p><p><a href="/writing/avoid-total-ruin/">Avoid Total Ruin</a> — Muhammad’s Newsletter</p><p>The following factors will affect how much you put in a specific type of asset:</p><ul><li><p>Your time horizon</p></li><li><p><a href="/writing/risk-tolerance/">your risk profile</a>, which is affected by your age, your risk tolerance etc.</p></li></ul><p>Let me leave you with a few words I saw on Instagram.</p><p>“What works for them may not work for you.</p><p>What worked there may not work here. </p><p>And what worked then may not work now.”</p><p> And that is why it is called PERSONAL finance.</p>
 </div>
 <div class="art-foot">
   <div class="art-tags"><span>Newsletter</span></div>
@@ -99,7 +120,21 @@ footer.site a{color:var(--cream)}
   </div>
   <div class="art-nav"><a href="/writing/how-interest-rates-affect-you/">← How interest rates affect you</a><a href="/writing/good-luck/" style="text-align:right">Good Luck →</a></div>
 </div>
-</article>
+</article><script>
+(function(){
+  var side=document.querySelector('.toc-side');if(!side)return;
+  var links=[].slice.call(side.querySelectorAll('a')),heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var head=document.querySelector('.art-head'),foot=document.querySelector('.art-foot');
+  function tick(){
+    var y=window.innerHeight;
+    side.classList.toggle('show',head.getBoundingClientRect().bottom<80&&foot.getBoundingClientRect().top>y*0.6);
+    var cur=0;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<y*0.3)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  document.querySelectorAll('.toc-inline a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+})();
+</script>
 <footer class="site">
   <p>© 2026 Muhammad Tahir</p>
   <p>Content on this site is for general education only and is not personalised investment advice. Views are my own and do not represent my employer.</p>

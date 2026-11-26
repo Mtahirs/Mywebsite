@@ -64,6 +64,27 @@ footer.site a{color:var(--cream)}
 .art-body ol.footnotes{font-family:var(--sans);font-size:.88rem;color:var(--ink-muted);margin-top:1rem}
 .art-body hr{border:0;border-top:1px solid var(--cream-dark);margin:2.2rem 0}
 .art-body pre{background:var(--cream-dark);padding:1rem;overflow-x:auto;font-size:.9rem}
+.art-body h3,.art-body h4{scroll-margin-top:2rem}
+.toc-side{position:fixed;top:7rem;left:max(1.5rem,calc(50% - 350px - 290px));width:230px;max-height:calc(100vh - 10rem);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:var(--sans);z-index:5}
+.toc-side.show{opacity:1;visibility:visible}
+.toc-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.9rem}
+.toc-side ol,.toc-inline ol{list-style:none;margin:0;padding:0}
+.toc-side li{margin:0}
+.toc-side li a{display:block;padding:.38rem 0 .38rem .9rem;border-left:2px solid var(--cream-dark);color:var(--ink-faint);text-decoration:none;font-size:.86rem;line-height:1.35;transition:color .2s,border-color .2s}
+.toc-side li.sub a{padding-left:1.7rem;font-size:.8rem}
+.toc-side li a:hover{color:var(--ink)}
+.toc-side li a.on{color:var(--accent-dark);border-left-color:var(--accent)}
+.toc-inline{max-width:700px;margin:2.5rem auto 0;padding:0 1.5rem;font-family:var(--sans)}
+.toc-inline summary{cursor:pointer;font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);padding:.9rem 1.1rem;border:1px solid var(--cream-dark);list-style:none}
+.toc-inline summary::-webkit-details-marker{display:none}
+.toc-inline summary::after{content:"+";float:right;color:var(--accent)}
+.toc-inline[open] summary::after{content:"−"}
+.toc-inline ol{border:1px solid var(--cream-dark);border-top:0;padding:.6rem 1.1rem 1rem}
+.toc-inline li a{display:block;padding:.35rem 0;color:var(--ink-muted);text-decoration:none;font-size:.95rem}
+.toc-inline li.sub a{padding-left:1rem;font-size:.9rem}
+.toc-inline+.art-body{padding-top:2rem}
+@media(min-width:1240px){.toc-inline{display:none}.toc-inline+.art-body{padding-top:3.5rem}}
+@media(max-width:1239px){.toc-side{display:none}}
 .art-foot{max-width:700px;margin:0 auto;padding:1.5rem 1.5rem 4rem;border-top:1px solid var(--cream-dark)}
 .art-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
 .art-tags span{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-dark);background:rgba(79,94,34,.1);padding:.3rem .7rem}
@@ -88,10 +109,10 @@ footer.site a{color:var(--cream)}
   <h1 class="art-title">Concave and Convex</h1>
   <p class="art-sub">The best and worst of both worlds</p>
 </div></header>
-<div class="art-body">
-<p>Some situations or worlds are concave. Others are convex.</p><p>A situation where both extremes are better than a lukewarm or mid-ground is a convex disposition. </p><p>The opposite, where either extreme is worse than a mid-ground, is a concave disposition.</p><h3>Horseshoe Theory</h3><p>This is where both extremes tend to be the same. </p><blockquote><p>34. Horseshoe Theory
+<aside class="toc-side" aria-label="Contents"><p class="toc-label">Contents</p><ol><li class=""><a href="#horseshoe-theory">Horseshoe Theory</a></li><li class=""><a href="#convex">Convex</a></li><li class=""><a href="#concave">Concave</a></li></ol></aside><details class="toc-inline"><summary>Contents</summary><ol><li class=""><a href="#horseshoe-theory">Horseshoe Theory</a></li><li class=""><a href="#convex">Convex</a></li><li class=""><a href="#concave">Concave</a></li></ol></details><div class="art-body">
+<p>Some situations or worlds are concave. Others are convex.</p><p>A situation where both extremes are better than a lukewarm or mid-ground is a convex disposition. </p><p>The opposite, where either extreme is worse than a mid-ground, is a concave disposition.</p><h3 id="horseshoe-theory">Horseshoe Theory</h3><p>This is where both extremes tend to be the same. </p><blockquote><p>34. Horseshoe Theory
 
-Extreme opposites tend to look the same. For example, a far-right movement and a far-left movement can be equally violent or desire a similar outcome. People on both sides are more similar to each other than they are to people in the center.</p><p><a href="https://twitter.com/david_perell/status/1259602833793445888" rel="noopener" target="_blank">— David Perell (@david_perell)</a></p></blockquote><h3>Convex</h3><p>Using the COVID-19 virus, a 100% lockdown and a 0% lockdown were better than a 50% lockdown.</p><p>In a 100% lockdown, you had the transmission of the virus in check, but the downside was businesses were closed.</p><p>In a 0% lockdown, you had businesses open. However, the spread of the virus was very high.</p><p>In a 50% lockdown, businesses were closed, and the virus still spread. This is the worst of both worlds.<sup><a href="#fn-1" id="fnref-1">1</a></sup></p><p>In the tweet below, assuming it is true, we have a convex situation.</p><blockquote><p>A theory:
+Extreme opposites tend to look the same. For example, a far-right movement and a far-left movement can be equally violent or desire a similar outcome. People on both sides are more similar to each other than they are to people in the center.</p><p><a href="https://twitter.com/david_perell/status/1259602833793445888" rel="noopener" target="_blank">— David Perell (@david_perell)</a></p></blockquote><h3 id="convex">Convex</h3><p>Using the COVID-19 virus, a 100% lockdown and a 0% lockdown were better than a 50% lockdown.</p><p>In a 100% lockdown, you had the transmission of the virus in check, but the downside was businesses were closed.</p><p>In a 0% lockdown, you had businesses open. However, the spread of the virus was very high.</p><p>In a 50% lockdown, businesses were closed, and the virus still spread. This is the worst of both worlds.<sup><a href="#fn-1" id="fnref-1">1</a></sup></p><p>In the tweet below, assuming it is true, we have a convex situation.</p><blockquote><p>A theory:
 Assuming red meat isn't good for your health (at old age). 
 
 And there are people whose diet is majorly meat even in old age and do not see any side effects.
@@ -99,7 +120,7 @@ And there are people whose diet is majorly meat even in old age and do not see a
 So assuming that both are true.
 Isn't that a contradiction?
 
-Well maybe not</p><p><a href="https://twitter.com/mtgtfh/status/1435983149046112258" rel="noopener" target="_blank">— Ye (@mtgtfh)</a></p></blockquote><h3>Concave</h3><p>Imagine if you had to choose between full-blown socialism (eat the rich) or full-blown capitalism (total free market). Both situations result in worse outcomes than, say, a mix of both. </p><p>A capitalist society with social benefit structures such as health care schemes and food banks etc.</p><p>Would you rather take a bath with any extreme temperatures of water(freezing water or boiling water)?? </p><p>None, I am sure. Lukewarm water would do.</p><p>Look at immigration too. </p><p>Would allowing everybody in do any better than allowing nobody in? It is best only to allow some.</p><p>A heuristic for distinguishing between both is :</p><ol><li><p>If it is the worst of both worlds, it is a convex disposition.</p></li><li><p>If it is the best of both worlds, it is a concave disposition.</p></li></ol><p>To read more on this, <strong>Vitalik Buterin </strong>explains it with more concrete examples here: <a href="https://vitalik.ca/general/2020/11/08/concave.html" rel="noopener" target="_blank">Convex and Concave Dispositions (vitalik.ca)</a></p><hr><ol class="footnotes"><li id="fn-1">This scenario was true during the early part of the pandemic. Now, it doesn’t seem so. So you all stay safe. <a href="#fnref-1">↩</a></li></ol>
+Well maybe not</p><p><a href="https://twitter.com/mtgtfh/status/1435983149046112258" rel="noopener" target="_blank">— Ye (@mtgtfh)</a></p></blockquote><h3 id="concave">Concave</h3><p>Imagine if you had to choose between full-blown socialism (eat the rich) or full-blown capitalism (total free market). Both situations result in worse outcomes than, say, a mix of both. </p><p>A capitalist society with social benefit structures such as health care schemes and food banks etc.</p><p>Would you rather take a bath with any extreme temperatures of water(freezing water or boiling water)?? </p><p>None, I am sure. Lukewarm water would do.</p><p>Look at immigration too. </p><p>Would allowing everybody in do any better than allowing nobody in? It is best only to allow some.</p><p>A heuristic for distinguishing between both is :</p><ol><li><p>If it is the worst of both worlds, it is a convex disposition.</p></li><li><p>If it is the best of both worlds, it is a concave disposition.</p></li></ol><p>To read more on this, <strong>Vitalik Buterin </strong>explains it with more concrete examples here: <a href="https://vitalik.ca/general/2020/11/08/concave.html" rel="noopener" target="_blank">Convex and Concave Dispositions (vitalik.ca)</a></p><hr/><ol class="footnotes"><li id="fn-1">This scenario was true during the early part of the pandemic. Now, it doesn’t seem so. So you all stay safe. <a href="#fnref-1">↩</a></li></ol>
 </div>
 <div class="art-foot">
   <div class="art-tags"><span>Newsletter</span></div>
@@ -109,7 +130,21 @@ Well maybe not</p><p><a href="https://twitter.com/mtgtfh/status/1435983149046112
   </div>
   <div class="art-nav"><a href="/writing/risk-tolerance/">← Risk Tolerance</a><a href="/writing/growing-new-skin/" style="text-align:right">Growing New Skin →</a></div>
 </div>
-</article>
+</article><script>
+(function(){
+  var side=document.querySelector('.toc-side');if(!side)return;
+  var links=[].slice.call(side.querySelectorAll('a')),heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var head=document.querySelector('.art-head'),foot=document.querySelector('.art-foot');
+  function tick(){
+    var y=window.innerHeight;
+    side.classList.toggle('show',head.getBoundingClientRect().bottom<80&&foot.getBoundingClientRect().top>y*0.6);
+    var cur=0;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<y*0.3)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  document.querySelectorAll('.toc-inline a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+})();
+</script>
 <footer class="site">
   <p>© 2026 Muhammad Tahir</p>
   <p>Content on this site is for general education only and is not personalised investment advice. Views are my own and do not represent my employer.</p>

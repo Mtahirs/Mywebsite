@@ -64,6 +64,27 @@ footer.site a{color:var(--cream)}
 .art-body ol.footnotes{font-family:var(--sans);font-size:.88rem;color:var(--ink-muted);margin-top:1rem}
 .art-body hr{border:0;border-top:1px solid var(--cream-dark);margin:2.2rem 0}
 .art-body pre{background:var(--cream-dark);padding:1rem;overflow-x:auto;font-size:.9rem}
+.art-body h3,.art-body h4{scroll-margin-top:2rem}
+.toc-side{position:fixed;top:7rem;left:max(1.5rem,calc(50% - 350px - 290px));width:230px;max-height:calc(100vh - 10rem);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:var(--sans);z-index:5}
+.toc-side.show{opacity:1;visibility:visible}
+.toc-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.9rem}
+.toc-side ol,.toc-inline ol{list-style:none;margin:0;padding:0}
+.toc-side li{margin:0}
+.toc-side li a{display:block;padding:.38rem 0 .38rem .9rem;border-left:2px solid var(--cream-dark);color:var(--ink-faint);text-decoration:none;font-size:.86rem;line-height:1.35;transition:color .2s,border-color .2s}
+.toc-side li.sub a{padding-left:1.7rem;font-size:.8rem}
+.toc-side li a:hover{color:var(--ink)}
+.toc-side li a.on{color:var(--accent-dark);border-left-color:var(--accent)}
+.toc-inline{max-width:700px;margin:2.5rem auto 0;padding:0 1.5rem;font-family:var(--sans)}
+.toc-inline summary{cursor:pointer;font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);padding:.9rem 1.1rem;border:1px solid var(--cream-dark);list-style:none}
+.toc-inline summary::-webkit-details-marker{display:none}
+.toc-inline summary::after{content:"+";float:right;color:var(--accent)}
+.toc-inline[open] summary::after{content:"−"}
+.toc-inline ol{border:1px solid var(--cream-dark);border-top:0;padding:.6rem 1.1rem 1rem}
+.toc-inline li a{display:block;padding:.35rem 0;color:var(--ink-muted);text-decoration:none;font-size:.95rem}
+.toc-inline li.sub a{padding-left:1rem;font-size:.9rem}
+.toc-inline+.art-body{padding-top:2rem}
+@media(min-width:1240px){.toc-inline{display:none}.toc-inline+.art-body{padding-top:3.5rem}}
+@media(max-width:1239px){.toc-side{display:none}}
 .art-foot{max-width:700px;margin:0 auto;padding:1.5rem 1.5rem 4rem;border-top:1px solid var(--cream-dark)}
 .art-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
 .art-tags span{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-dark);background:rgba(79,94,34,.1);padding:.3rem .7rem}
@@ -88,8 +109,8 @@ footer.site a{color:var(--cream)}
   <h1 class="art-title">Before Investing</h1>
   <p class="art-sub">one more turn and you&#x27;ve arrived at your destination.</p>
 </div></header>
-<div class="art-body">
-<p>So you have reduced your expenses, and increased your earnings. Congratulations, you have done well.</p><p>You might want to pause and catch a breather, before proceeding to invest. </p><p>Investing unlike saving is about taking risk —the right kind of risk, for an expected return.</p><h3>Risk</h3><p>Risk here can be considered the chance/possibility of a) getting a return and how large that return can be, and b) not getting a return and how large your loss can be.</p><p>The probability of getting head (H) when you toss a coin is 50%. The probability should still remain the same, at 50% even if you toss it 10 times. Based on this, our expectation is that we get 5 heads for every 10 toss.</p><p>When you actually toss the coin, you might or might not get 5 heads. You are likely to get more than 5 or less than 5 head, and rarely get exactly 5 head.</p><p>Risk in investing is a question of how much variance, i.e. how much does the return vary from the expected return.</p><blockquote><p>The more risky an investment is, the wider the range of return (high variance), and vice versa.</p></blockquote><p>Having risk as the underpinning of investing guides your investment choices. But first, you need to know yourself.</p><p>Before setting out to invest, even after (you think) you understand risk, there are a set of questions or generally an investment  statement policy/plan you have to create for yourself/investment manager, or with an advisor.</p><p>This helps you create what you want to achieve, and how you want to achieve what you want to achieve.</p><h3>ISP</h3><p>An investment statement policy is a document that states your investment policies, usually for your portfolio manager, which guides how your funds are invested by the fund manager. </p><p>This should take into account the following:</p><ol><li><p> <strong>Aims and Objectives:</strong> These are goals you want to achieve, and the overall theme of your investments. This could be growth, income, capital preservation or a combination of any. </p></li><li><p><strong>Risk/return profile:</strong> This states your willingness and ability to take on risk. This is a result after a risk tolerance assessment. </p></li><li><p><strong>Time horizon:</strong> This looks at how long you want to stay invested. </p></li><li><p><strong>Asset Allocation:</strong> There is a universe of assets to invest in at any given time. Asset allocation guides how much of your portfolio is in an asset class. </p></li><li><p><strong>Selection Criteria:</strong> This is your screener, the criteria you use to decide whether to invest in a particular security within an asset class. </p></li></ol><p>Other things to consider are your liquidity needs and the capital or funds you currently have. </p><p>It is important to note that investing depends largely on you —your beliefs, philosophy, and even temperament.</p><p>Remember, personal finance is personal.</p><h3></h3><hr/><h3>Readings</h3><ol><li><p><a href="/writing/intro-to-investing/">Intro to Investing</a></p></li><li><p><a href="/writing/risk-and-asset-allocation-ii-risk-categories/">Risk and Asset Allocation II: Risk Categories</a></p></li><li><p><a href="https://catherineshannon.substack.com/p/how-to-make-the-most-of-your-20s-37a" rel="noopener" target="_blank">How to Make the Most of Your 20s</a> — Catherine Shannon</p></li></ol>
+<aside class="toc-side" aria-label="Contents"><p class="toc-label">Contents</p><ol><li class=""><a href="#risk">Risk</a></li><li class=""><a href="#isp">ISP</a></li><li class=""><a href="#readings">Readings</a></li></ol></aside><details class="toc-inline"><summary>Contents</summary><ol><li class=""><a href="#risk">Risk</a></li><li class=""><a href="#isp">ISP</a></li><li class=""><a href="#readings">Readings</a></li></ol></details><div class="art-body">
+<p>So you have reduced your expenses, and increased your earnings. Congratulations, you have done well.</p><p>You might want to pause and catch a breather, before proceeding to invest. </p><p>Investing unlike saving is about taking risk —the right kind of risk, for an expected return.</p><h3 id="risk">Risk</h3><p>Risk here can be considered the chance/possibility of a) getting a return and how large that return can be, and b) not getting a return and how large your loss can be.</p><p>The probability of getting head (H) when you toss a coin is 50%. The probability should still remain the same, at 50% even if you toss it 10 times. Based on this, our expectation is that we get 5 heads for every 10 toss.</p><p>When you actually toss the coin, you might or might not get 5 heads. You are likely to get more than 5 or less than 5 head, and rarely get exactly 5 head.</p><p>Risk in investing is a question of how much variance, i.e. how much does the return vary from the expected return.</p><blockquote><p>The more risky an investment is, the wider the range of return (high variance), and vice versa.</p></blockquote><p>Having risk as the underpinning of investing guides your investment choices. But first, you need to know yourself.</p><p>Before setting out to invest, even after (you think) you understand risk, there are a set of questions or generally an investment  statement policy/plan you have to create for yourself/investment manager, or with an advisor.</p><p>This helps you create what you want to achieve, and how you want to achieve what you want to achieve.</p><h3 id="isp">ISP</h3><p>An investment statement policy is a document that states your investment policies, usually for your portfolio manager, which guides how your funds are invested by the fund manager. </p><p>This should take into account the following:</p><ol><li><p> <strong>Aims and Objectives:</strong> These are goals you want to achieve, and the overall theme of your investments. This could be growth, income, capital preservation or a combination of any. </p></li><li><p><strong>Risk/return profile:</strong> This states your willingness and ability to take on risk. This is a result after a risk tolerance assessment. </p></li><li><p><strong>Time horizon:</strong> This looks at how long you want to stay invested. </p></li><li><p><strong>Asset Allocation:</strong> There is a universe of assets to invest in at any given time. Asset allocation guides how much of your portfolio is in an asset class. </p></li><li><p><strong>Selection Criteria:</strong> This is your screener, the criteria you use to decide whether to invest in a particular security within an asset class. </p></li></ol><p>Other things to consider are your liquidity needs and the capital or funds you currently have. </p><p>It is important to note that investing depends largely on you —your beliefs, philosophy, and even temperament.</p><p>Remember, personal finance is personal.</p><h3></h3><hr/><h3 id="readings">Readings</h3><ol><li><p><a href="/writing/intro-to-investing/">Intro to Investing</a></p></li><li><p><a href="/writing/risk-and-asset-allocation-ii-risk-categories/">Risk and Asset Allocation II: Risk Categories</a></p></li><li><p><a href="https://catherineshannon.substack.com/p/how-to-make-the-most-of-your-20s-37a" rel="noopener" target="_blank">How to Make the Most of Your 20s</a> — Catherine Shannon</p></li></ol>
 </div>
 <div class="art-foot">
   <div class="art-tags"><span>Newsletter</span></div>
@@ -99,7 +120,21 @@ footer.site a{color:var(--cream)}
   </div>
   <div class="art-nav"><a href="/writing/savings/">← Savings</a><a href="/writing/trying-hard-not-to-go-broke/" style="text-align:right">Trying Hard not to go Broke →</a></div>
 </div>
-</article>
+</article><script>
+(function(){
+  var side=document.querySelector('.toc-side');if(!side)return;
+  var links=[].slice.call(side.querySelectorAll('a')),heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var head=document.querySelector('.art-head'),foot=document.querySelector('.art-foot');
+  function tick(){
+    var y=window.innerHeight;
+    side.classList.toggle('show',head.getBoundingClientRect().bottom<80&&foot.getBoundingClientRect().top>y*0.6);
+    var cur=0;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<y*0.3)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  document.querySelectorAll('.toc-inline a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+})();
+</script>
 <footer class="site">
   <p>© 2026 Muhammad Tahir</p>
   <p>Content on this site is for general education only and is not personalised investment advice. Views are my own and do not represent my employer.</p>

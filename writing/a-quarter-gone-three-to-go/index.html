@@ -64,6 +64,27 @@ footer.site a{color:var(--cream)}
 .art-body ol.footnotes{font-family:var(--sans);font-size:.88rem;color:var(--ink-muted);margin-top:1rem}
 .art-body hr{border:0;border-top:1px solid var(--cream-dark);margin:2.2rem 0}
 .art-body pre{background:var(--cream-dark);padding:1rem;overflow-x:auto;font-size:.9rem}
+.art-body h3,.art-body h4{scroll-margin-top:2rem}
+.toc-side{position:fixed;top:7rem;left:max(1.5rem,calc(50% - 350px - 290px));width:230px;max-height:calc(100vh - 10rem);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:var(--sans);z-index:5}
+.toc-side.show{opacity:1;visibility:visible}
+.toc-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.9rem}
+.toc-side ol,.toc-inline ol{list-style:none;margin:0;padding:0}
+.toc-side li{margin:0}
+.toc-side li a{display:block;padding:.38rem 0 .38rem .9rem;border-left:2px solid var(--cream-dark);color:var(--ink-faint);text-decoration:none;font-size:.86rem;line-height:1.35;transition:color .2s,border-color .2s}
+.toc-side li.sub a{padding-left:1.7rem;font-size:.8rem}
+.toc-side li a:hover{color:var(--ink)}
+.toc-side li a.on{color:var(--accent-dark);border-left-color:var(--accent)}
+.toc-inline{max-width:700px;margin:2.5rem auto 0;padding:0 1.5rem;font-family:var(--sans)}
+.toc-inline summary{cursor:pointer;font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);padding:.9rem 1.1rem;border:1px solid var(--cream-dark);list-style:none}
+.toc-inline summary::-webkit-details-marker{display:none}
+.toc-inline summary::after{content:"+";float:right;color:var(--accent)}
+.toc-inline[open] summary::after{content:"−"}
+.toc-inline ol{border:1px solid var(--cream-dark);border-top:0;padding:.6rem 1.1rem 1rem}
+.toc-inline li a{display:block;padding:.35rem 0;color:var(--ink-muted);text-decoration:none;font-size:.95rem}
+.toc-inline li.sub a{padding-left:1rem;font-size:.9rem}
+.toc-inline+.art-body{padding-top:2rem}
+@media(min-width:1240px){.toc-inline{display:none}.toc-inline+.art-body{padding-top:3.5rem}}
+@media(max-width:1239px){.toc-side{display:none}}
 .art-foot{max-width:700px;margin:0 auto;padding:1.5rem 1.5rem 4rem;border-top:1px solid var(--cream-dark)}
 .art-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
 .art-tags span{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-dark);background:rgba(79,94,34,.1);padding:.3rem .7rem}
@@ -88,8 +109,8 @@ footer.site a{color:var(--cream)}
   <h1 class="art-title">A Quarter Gone, Three to Go</h1>
   <p class="art-sub">time to show me the results.</p>
 </div></header>
-<div class="art-body">
-<p>Long time no see. </p><p>It’s suddenly April, and a quarter of 2026 is already gone. This is your first of three checkpoints for us to pause and reflect.</p><p>There’s a reason organizations publish quarterly reports. They check progress, compare targets with results, and adjust. It’s a habit worth borrowing, and one I’m taking seriously this year as my age is becoming  serious too.</p><p>At the start of the year, it is customary to set financial goals you’d like to achieve. The whole SMART goals framework but now is the time to see how far we’ve come towards, or drifted away from, those goals.</p><h3>The Income Check</h3><p>The first step is to check whether you’ve earned as much as you projected. A simple bank statement check helps with this. If you have, the first item is checked off.</p><p>If you earned less: Sit with it and find out why. For 9-to-5ers with steady, predictable income, this should be straightforward. For freelancers, business owners, or anyone with irregular income, the average of your earnings is sufficient as a comparable.</p><p>If you earned more: Dig into the “why” there, too. What did you do differently to exceed your expectations?</p><h3>The Savings Rate</h3><p>Next, look at your savings, specifically your savings rate. If you earned one million and saved one hundred thousand, that’s a 10% savings rate. If that was your target, another box checked.</p><p>If you fell short, ask yourself the hard questions:</p><ul><li><p>Did you earn less than you projected?</p></li><li><p>Did the cost of living increase? Which line items rose, and by how much?</p></li><li><p>Are there unnecessary expenses you can realistically cut?</p></li><li><p>What are your plans to get back to your target savings rate?</p></li></ul><p>To answer these, you’ll need to go deeper into your spending. Review your bank and card statements. Follow the money. Find the leak, if there is one.</p><p>Once you understand your income and savings, your spending becomes clearer. But don’t stop at totals. Break it down. What are your biggest expenses: rent, food, transport? Are they flexible? What can you actually change?</p><h3>The Investment Habit</h3><p>If you set a goal to invest, where do you stand?</p><p>Have you invested at all? How much or how little doesn’t matter yet — the act itself, building the habit, is what counts.</p><p>Are you on track, or have the day-to-day demands pushed investing into a “I’ll do it later” corner?</p><p> If you haven’t started, remember: only a quarter of the year is gone. Don’t let the remaining three pass you by.</p><h3>Looking Ahead</h3><p>Once this is done, look at the goals you set for the year. See how much closer  or further you are compared to where you began.</p><p>Take out a sheet of paper and write down goals for this quarter, based on where you are right now –not where you hoped to be–  that will move you closer to where you want to be.</p><p>It’s important not to try to achieve everything this quarter, or to overcorrect for the last one. Simply look at where you are at this moment and write down goals you can realistically achieve. Something not so easy that it doesn’t challenge you, and not so hard that you give up before you even start.</p><p><strong>Do what you can today; tomorrow will take care of itself. But don’t make the mistake of thinking tomorrow will take care of itself </strong><em><strong>if</strong></em><strong> you don’t take care of today.</strong></p><p>I hope this inspires you to do one thing you’ve been putting off. It could literally change your life.</p>
+<aside class="toc-side" aria-label="Contents"><p class="toc-label">Contents</p><ol><li class=""><a href="#the-income-check">The Income Check</a></li><li class=""><a href="#the-savings-rate">The Savings Rate</a></li><li class=""><a href="#the-investment-habit">The Investment Habit</a></li><li class=""><a href="#looking-ahead">Looking Ahead</a></li></ol></aside><details class="toc-inline"><summary>Contents</summary><ol><li class=""><a href="#the-income-check">The Income Check</a></li><li class=""><a href="#the-savings-rate">The Savings Rate</a></li><li class=""><a href="#the-investment-habit">The Investment Habit</a></li><li class=""><a href="#looking-ahead">Looking Ahead</a></li></ol></details><div class="art-body">
+<p>Long time no see. </p><p>It’s suddenly April, and a quarter of 2026 is already gone. This is your first of three checkpoints for us to pause and reflect.</p><p>There’s a reason organizations publish quarterly reports. They check progress, compare targets with results, and adjust. It’s a habit worth borrowing, and one I’m taking seriously this year as my age is becoming  serious too.</p><p>At the start of the year, it is customary to set financial goals you’d like to achieve. The whole SMART goals framework but now is the time to see how far we’ve come towards, or drifted away from, those goals.</p><h3 id="the-income-check">The Income Check</h3><p>The first step is to check whether you’ve earned as much as you projected. A simple bank statement check helps with this. If you have, the first item is checked off.</p><p>If you earned less: Sit with it and find out why. For 9-to-5ers with steady, predictable income, this should be straightforward. For freelancers, business owners, or anyone with irregular income, the average of your earnings is sufficient as a comparable.</p><p>If you earned more: Dig into the “why” there, too. What did you do differently to exceed your expectations?</p><h3 id="the-savings-rate">The Savings Rate</h3><p>Next, look at your savings, specifically your savings rate. If you earned one million and saved one hundred thousand, that’s a 10% savings rate. If that was your target, another box checked.</p><p>If you fell short, ask yourself the hard questions:</p><ul><li><p>Did you earn less than you projected?</p></li><li><p>Did the cost of living increase? Which line items rose, and by how much?</p></li><li><p>Are there unnecessary expenses you can realistically cut?</p></li><li><p>What are your plans to get back to your target savings rate?</p></li></ul><p>To answer these, you’ll need to go deeper into your spending. Review your bank and card statements. Follow the money. Find the leak, if there is one.</p><p>Once you understand your income and savings, your spending becomes clearer. But don’t stop at totals. Break it down. What are your biggest expenses: rent, food, transport? Are they flexible? What can you actually change?</p><h3 id="the-investment-habit">The Investment Habit</h3><p>If you set a goal to invest, where do you stand?</p><p>Have you invested at all? How much or how little doesn’t matter yet — the act itself, building the habit, is what counts.</p><p>Are you on track, or have the day-to-day demands pushed investing into a “I’ll do it later” corner?</p><p> If you haven’t started, remember: only a quarter of the year is gone. Don’t let the remaining three pass you by.</p><h3 id="looking-ahead">Looking Ahead</h3><p>Once this is done, look at the goals you set for the year. See how much closer  or further you are compared to where you began.</p><p>Take out a sheet of paper and write down goals for this quarter, based on where you are right now –not where you hoped to be–  that will move you closer to where you want to be.</p><p>It’s important not to try to achieve everything this quarter, or to overcorrect for the last one. Simply look at where you are at this moment and write down goals you can realistically achieve. Something not so easy that it doesn’t challenge you, and not so hard that you give up before you even start.</p><p><strong>Do what you can today; tomorrow will take care of itself. But don’t make the mistake of thinking tomorrow will take care of itself </strong><em><strong>if</strong></em><strong> you don’t take care of today.</strong></p><p>I hope this inspires you to do one thing you’ve been putting off. It could literally change your life.</p>
 </div>
 <div class="art-foot">
   <div class="art-tags"><span>Newsletter</span></div>
@@ -99,7 +120,21 @@ footer.site a{color:var(--cream)}
   </div>
   <div class="art-nav"><a href="/writing/mmxxv/">← MMXXV</a><a href="/writing/decoding-the-mpc-what-cbn-decisions-actually-mean-for-your-wallet/" style="text-align:right">Decoding the MPC: What CBN Decisions Actually Mean for Your Wallet →</a></div>
 </div>
-</article>
+</article><script>
+(function(){
+  var side=document.querySelector('.toc-side');if(!side)return;
+  var links=[].slice.call(side.querySelectorAll('a')),heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var head=document.querySelector('.art-head'),foot=document.querySelector('.art-foot');
+  function tick(){
+    var y=window.innerHeight;
+    side.classList.toggle('show',head.getBoundingClientRect().bottom<80&&foot.getBoundingClientRect().top>y*0.6);
+    var cur=0;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<y*0.3)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  document.querySelectorAll('.toc-inline a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+})();
+</script>
 <footer class="site">
   <p>© 2026 Muhammad Tahir</p>
   <p>Content on this site is for general education only and is not personalised investment advice. Views are my own and do not represent my employer.</p>
