@@ -1,0 +1,15 @@
+<script>
+(function(){
+  var side=document.querySelector('.toc-side');if(!side)return;
+  var links=[].slice.call(side.querySelectorAll('a')),heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var head=document.querySelector('.art-head'),foot=document.querySelector('.art-foot');
+  function tick(){
+    var y=window.innerHeight;
+    side.classList.toggle('show',head.getBoundingClientRect().bottom<80&&foot.getBoundingClientRect().top>y*0.6);
+    var cur=0;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<y*0.3)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  document.querySelectorAll('.toc-inline a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+})();
+</script>
