@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Muhammad Tahir</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#2C3612" />
+  <style>
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F4F0E4;color:#2C3612;font-family:Georgia,'Times New Roman',serif;text-align:center;padding:2rem;box-sizing:border-box}
+    h1{font-size:2.4rem;margin:0 0 1rem}
+    p{font-size:1.1rem;line-height:1.6;margin:0 0 1.6rem;color:#4a4a3a}
+    a{color:#A9481F}
+    .links a{display:inline-block;margin:0 .8rem;font-family:ui-monospace,Menlo,monospace;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>This page isn't here</h1>
+    <p>It may have moved when the site was rebuilt. Every article now lives in the writing archive.</p>
+    <p class="links"><a href="/writing/">Writing</a><a href="/">Home</a></p>
+  </main>
+  <script>
+    // Old blog addresses were /article-name/. If that article now lives under /writing/, send the reader there.
+    (function () {
+      var m = location.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+      if (!m) return;
+      var target = '/writing/' + m[1] + '/';
+      fetch(target, { method: 'HEAD' }).then(function (r) { if (r.ok) location.replace(target); }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>
